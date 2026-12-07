@@ -25,3 +25,19 @@
 | 10 生成报告 | `sbatch -p gre -A professors -c 3 --mem=8G scripts/cpu.sbatch build_report.py` |
 
 数据校验以 `data/processed/split_manifest.json` 为准，测试集 MD5 不匹配会终止训练或后续评估。人工记录绑定实际 row_id 与排名，软硬件差异导致排名或预测改变时必须重审对应行。BERT 最佳 checkpoint 和预测保存到项目目录，训练和推理解读见 `report/report.md`；作业、时间和过程见 `RUN_LOG.md`。
+
+## 第 2 轮修订（复用已保存预测）
+
+在祝融项目根目录按顺序运行下列 CPU 作业。BERT 和 Qwen 使用第 1 轮的冻结预测，Cleanlab 标记与 V3 训练集沿用第 1 轮 C=4 的产物，测试集和原参考标签保持原样。公开仓库的训练切分及预测不包含评论全文，在原服务器复算，或先以数据源和原切分清单重建等价的输入。
+
+| 步骤 | 命令 |
+| --- | --- |
+| 核对第 1 轮参考区间 | `sbatch -p gre -A professors -c 2 --mem=8G scripts/cpu.sbatch s07_compare.py --check-round1`（需保留服务器 `revision2/round1/` 冻结预测） |
+| 扩展 TF-IDF 网格 | `sbatch -p gre -A professors -c 4 --mem=12G scripts/cpu.sbatch s05_baseline_tfidf.py --versions v0 v1 v2 v3`（包括 V2_word；若选中 64 才加 256） |
+| 三种子和清洗对比 | `sbatch -p gre -A professors -c 2 --mem=8G scripts/cpu.sbatch s07_compare.py` |
+| 复核泄漏演示 | `sbatch -p gre -A professors -c 2 --mem=8G scripts/cpu.sbatch s10_leakage_demo.py` |
+| 更新 TF-IDF 与 BERT 的错例对照 | `sbatch -p gre -A professors -c 2 --mem=8G scripts/cpu.sbatch s09_error_analysis.py` |
+| 共同错例与标签质量 | `sbatch -p gre -A professors -c 2 --mem=8G scripts/cpu.sbatch s11_ceiling_analysis.py`（读取已逐条判读的 `src/all_wrong_review.tsv`；只导出待审队列时加 `--extract`） |
+| 生成与核验报告 | 先提交 `scripts/cpu.sbatch build_report.py`，完成后提交 `scripts/cpu.sbatch verify_delivery.py` |
+
+对照第 1 轮与第 2 轮的 TF-IDF 预测时应使用同一个固定测试集，并在覆盖前保存旧预测。第 1 轮发布内容在 [历史提交](https://github.com/slyfeness/waimai-sentiment/tree/2d4ba763be101372bfaa2ab1335f90203be02dde) 中可查。运行日志记录实际作业与逐项复核结果。

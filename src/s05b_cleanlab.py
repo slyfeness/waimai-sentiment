@@ -15,9 +15,8 @@ def main():
     assert_test_untouched()
     start=time.monotonic()
     train=get_split("v2")
-    baseline=pd.read_csv(TABLES/"05_tfidf_results.csv")
-    c=float(baseline.loc[baseline.version.eq("v2"),"c"].iloc[0])
     conf=CONFIG["cleanlab"]
+    c=float(conf["base_c"])
     folds=StratifiedKFold(n_splits=conf["n_folds"],shuffle=True,random_state=SEED)
     probs=cross_val_predict(make_model(c),train.text,train.label,cv=folds,method="predict_proba",n_jobs=1)
     issues=find_label_issues(train.label.to_numpy(),probs,filter_by=conf["filter_by"],

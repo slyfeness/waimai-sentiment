@@ -1,0 +1,38 @@
+{
+  "test_rows": 1190,
+  "all_wrong": 68,
+  "strict_all_wrong": 61,
+  "round1_all_wrong": 68,
+  "categories": {
+    "疑似标签错误": 34,
+    "标签标准不一致": 13,
+    "真难例": 17,
+    "信息不足": 4
+  },
+  "estimate": [
+    {
+      "model": "BERT V3 seed 42",
+      "full_rows": 1190,
+      "excluded_suspected_rows": 34,
+      "remaining_rows": 1156,
+      "official_macro_f1": 0.8890981309612567,
+      "macro_f1_after_exclusion_sensitivity_only": 0.9186292856284444
+    },
+    {
+      "model": "TF-IDF V3",
+      "full_rows": 1190,
+      "excluded_suspected_rows": 34,
+      "remaining_rows": 1156,
+      "official_macro_f1": 0.8921360964811846,
+      "macro_f1_after_exclusion_sensitivity_only": 0.9214895257111615
+    },
+    {
+      "model": "Qwen3.5-9B",
+      "full_rows": 1190,
+      "excluded_suspected_rows": 34,
+      "remaining_rows": 1156,
+      "official_macro_f1": 0.8942761079979623,
+      "macro_f1_after_exclusion_sensitivity_only": 0.9244188225899673
+    }
+  ]
+}

@@ -190,7 +190,10 @@
       "tfidf_macro_f1": 0.8919990446620492,
       "bert_mean": 0.9010864984423193,
       "bert_sd": 0.0069794020347483,
-      "bert_successful_seeds": 3
+      "bert_successful_seeds": 3,
+      "bert_min": 0.8953857858933048,
+      "bert_max": 0.908870257202716,
+      "bert_vs_v2_mean_div_version_sd": 0.2881982838189768
     },
     {
       "version": "v1",
@@ -198,7 +201,10 @@
       "tfidf_macro_f1": 0.890243747296644,
       "bert_mean": 0.8958766390579721,
       "bert_sd": 0.001488678701326,
-      "bert_successful_seeds": 3
+      "bert_successful_seeds": 3,
+      "bert_min": 0.8942761079979623,
+      "bert_max": 0.8972199418981499,
+      "bert_vs_v2_mean_div_version_sd": -2.1484875769370806
     },
     {
       "version": "v2",
@@ -206,7 +212,10 @@
       "tfidf_macro_f1": 0.8911209253885952,
       "bert_mean": 0.899075046753822,
       "bert_sd": 0.0032703088909229,
-      "bert_successful_seeds": 3
+      "bert_successful_seeds": 3,
+      "bert_min": 0.8952988193168068,
+      "bert_max": 0.9009631604723296,
+      "bert_vs_v2_mean_div_version_sd": 0.0
     },
     {
       "version": "v3",
@@ -214,21 +223,107 @@
       "tfidf_macro_f1": 0.8921360964811846,
       "bert_mean": 0.8962864216123129,
       "bert_sd": 0.0062792723994601,
-      "bert_successful_seeds": 3
+      "bert_successful_seeds": 3,
+      "bert_min": 0.8890981309612567,
+      "bert_max": 0.9007025280096537,
+      "bert_vs_v2_mean_div_version_sd": -0.4441000428248484
     }
   ],
-  "v3_pair": {
-    "comparison": "BERT V3 seed 42 − TF-IDF V3",
-    "bert_seed42_macro_f1": 0.8890981309612567,
-    "tfidf_macro_f1": 0.8921360964811846,
-    "difference": -0.0030379655199279,
-    "paired_ci_low": -0.015987102027193,
-    "paired_ci_high": 0.0097363234369619,
-    "interpretation": "差异不显著",
-    "tfidf_train_seconds": 0.4834224376827478,
-    "bert_train_seconds": 24.10161066055298,
-    "tfidf_inference_seconds": 0.0396976973861455,
-    "bert_inference_seconds": 0.4766289386898279
+  "v3_pairs": [
+    {
+      "comparison": "BERT V3 seed 42 − TF-IDF V3",
+      "seed": "42",
+      "bert_macro_f1": 0.8890981309612567,
+      "tfidf_macro_f1": 0.8921360964811846,
+      "difference": -0.0030379655199279,
+      "paired_ci_low": "-0.015987102027193018",
+      "paired_ci_high": "0.009736323436961939",
+      "interpretation": "差异不显著",
+      "bert_train_seconds": 24.10161066055298,
+      "bert_inference_seconds": 0.4766289386898279,
+      "tfidf_train_seconds": 0.4861052427440882,
+      "tfidf_inference_seconds": 0.0415220353752374
+    },
+    {
+      "comparison": "BERT V3 seed 43 − TF-IDF V3",
+      "seed": "43",
+      "bert_macro_f1": 0.8990586058660281,
+      "tfidf_macro_f1": 0.8921360964811846,
+      "difference": 0.0069225093848435,
+      "paired_ci_low": "-0.005997096050307895",
+      "paired_ci_high": "0.021046614594174354",
+      "interpretation": "差异不显著",
+      "bert_train_seconds": 20.50231590494513,
+      "bert_inference_seconds": 0.5417393650859594,
+      "tfidf_train_seconds": 0.4861052427440882,
+      "tfidf_inference_seconds": 0.0415220353752374
+    },
+    {
+      "comparison": "BERT V3 seed 44 − TF-IDF V3",
+      "seed": "44",
+      "bert_macro_f1": 0.9007025280096537,
+      "tfidf_macro_f1": 0.8921360964811846,
+      "difference": 0.008566431528469,
+      "paired_ci_low": "-0.00382028964364568",
+      "paired_ci_high": "0.020935178896010844",
+      "interpretation": "差异不显著",
+      "bert_train_seconds": 21.01268381252885,
+      "bert_inference_seconds": 0.5386237762868404,
+      "tfidf_train_seconds": 0.4861052427440882,
+      "tfidf_inference_seconds": 0.0415220353752374
+    },
+    {
+      "comparison": "三种子差值均值",
+      "seed": "mean",
+      "bert_macro_f1": 0.8962864216123129,
+      "tfidf_macro_f1": 0.8921360964811846,
+      "difference": 0.0041503251311281,
+      "paired_ci_low": "",
+      "paired_ci_high": "",
+      "interpretation": "描述性均值",
+      "bert_train_seconds": 21.87220345934232,
+      "bert_inference_seconds": 0.5189973600208759,
+      "tfidf_train_seconds": 0.4861052427440882,
+      "tfidf_inference_seconds": 0.0415220353752374
+    }
+  ],
+  "ceiling": {
+    "test_rows": 1190,
+    "all_wrong": 68,
+    "strict_all_wrong": 61,
+    "round1_all_wrong": 68,
+    "categories": {
+      "疑似标签错误": 34,
+      "标签标准不一致": 13,
+      "真难例": 17,
+      "信息不足": 4
+    },
+    "estimate": [
+      {
+        "model": "BERT V3 seed 42",
+        "full_rows": 1190,
+        "excluded_suspected_rows": 34,
+        "remaining_rows": 1156,
+        "official_macro_f1": 0.8890981309612567,
+        "macro_f1_after_exclusion_sensitivity_only": 0.9186292856284444
+      },
+      {
+        "model": "TF-IDF V3",
+        "full_rows": 1190,
+        "excluded_suspected_rows": 34,
+        "remaining_rows": 1156,
+        "official_macro_f1": 0.8921360964811846,
+        "macro_f1_after_exclusion_sensitivity_only": 0.9214895257111615
+      },
+      {
+        "model": "Qwen3.5-9B",
+        "full_rows": 1190,
+        "excluded_suspected_rows": 34,
+        "remaining_rows": 1156,
+        "official_macro_f1": 0.8942761079979623,
+        "macro_f1_after_exclusion_sensitivity_only": 0.9244188225899673
+      }
+    ]
   },
   "zero_shot": {
     "model": "Qwen/Qwen3.5-9B",
@@ -286,25 +381,29 @@
       "set": "泄漏切分全体",
       "rows": 1199,
       "seen_fraction": "0.012510425354462052",
-      "macro_f1": 0.8785546073788965
+      "macro_f1": 0.8785546073788965,
+      "selected_c": 4.0
     },
     {
       "set": "见过",
       "rows": 15,
       "seen_fraction": "",
-      "macro_f1": 0.7963800904977376
+      "macro_f1": 0.7963800904977376,
+      "selected_c": 4.0
     },
     {
       "set": "没见过",
       "rows": 1184,
       "seen_fraction": "",
-      "macro_f1": 0.8793112587101799
+      "macro_f1": 0.8793112587101799,
+      "selected_c": 4.0
     },
     {
       "set": "正规切分 V2 测试集",
       "rows": 1190,
       "seen_fraction": "0.0",
-      "macro_f1": 0.8911209253885952
+      "macro_f1": 0.8911209253885952,
+      "selected_c": 4.0
     }
   ],
   "error_reviewed": 116

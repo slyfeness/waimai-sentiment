@@ -1,0 +1,12 @@
+{
+  "seen_rows": 15,
+  "opposite_label": 6,
+  "same_label": 9,
+  "both_label_types": 0,
+  "old_seen_macro_f1": 0.7963800904977376,
+  "old_missed_rows": [
+    981,
+    3302,
+    8330
+  ]
+}
