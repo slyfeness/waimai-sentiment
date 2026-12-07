@@ -1,0 +1,28 @@
+DIRECT host=hf-mirror.com addresses=104.250.143.18,104.250.143.19,104.250.143.20,104.250.143.21,104.250.143.22
+104.250.143.18 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+104.250.143.19 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+104.250.143.20 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+104.250.143.21 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+104.250.143.22 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+HTTPS response=200 remote=104.250.143.19
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:05,  1.13s/it]You have used a large amount of egress over the last 30 days. To protect our platform health, once you reach your account's max quota, your downloads will be throttled or blocked. If you regularly need more, you may consider upgrading your current user or organization plan to benefit from higher allowances.
+Fetching 6 files:  33%|███▎      | 2/6 [00:01<00:03,  1.28it/s]Fetching 6 files:  50%|█████     | 3/6 [00:02<00:02,  1.44it/s]Fetching 6 files:  67%|██████▋   | 4/6 [00:02<00:01,  1.96it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:03<00:00,  1.57it/s]Fetching 6 files: 100%|██████████| 6/6 [01:37<00:00, 32.57s/it]Fetching 6 files: 100%|██████████| 6/6 [01:37<00:00, 16.32s/it]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 32863.47it/s]
+[1mBertForSequenceClassification LOAD REPORT[0m from: /file_storage01/home/weiyu/lanyi/projects/waimai_sentiment/models/bert_source
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+BertForSequenceClassification pytorch_model.bin 5c58d0b8ec1d9014354d691c538661bf00bfdb44

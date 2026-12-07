@@ -1,0 +1,12 @@
+DIRECT host=hf-mirror.com addresses=104.250.143.18,104.250.143.19,104.250.143.20,104.250.143.21,104.250.143.22
+104.250.143.18 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+104.250.143.19 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+104.250.143.20 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+104.250.143.21 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+104.250.143.22 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+HTTPS response=200 remote=104.250.143.19
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:01<00:04,  1.13s/it]Fetching 5 files:  40%|████      | 2/5 [00:01<00:02,  1.15it/s]Fetching 5 files:  80%|████████  | 4/5 [00:02<00:00,  1.87it/s]Fetching 5 files: 100%|██████████| 5/5 [00:02<00:00,  1.94it/s]
+/file_storage01/home/weiyu/lanyi/projects/waimai_sentiment/models/bert_source
+Using the latest cached version of the dataset since XiangPan/waimai_10k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /file_storage01/home/weiyu/lanyi/projects/waimai_sentiment/cache/huggingface/datasets/XiangPan___waimai_10k/default/0.0.0/dbb125403842b8924d864f09f1c0eb357bd57435 (last modified on Mon Dec  7 04:59:22 2026).
+train {'label': Value('int64'), 'text': Value('string')}

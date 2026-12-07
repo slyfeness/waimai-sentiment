@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8454.89it/s]
+[1mBertForSequenceClassification LOAD REPORT[0m from: /file_storage01/home/weiyu/lanyi/projects/waimai_sentiment/models/bert_source
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{'epoch': 1, 'train_loss': 0.31887371706897455, 'val_macro_f1': 0.9218108974358974}
+{'epoch': 2, 'train_loss': 0.1819050038003651, 'val_macro_f1': 0.9180427146836772}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.05s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.05s/it]
+COMPLETE bert_v2_s42 val=0.92181 test=0.89530 training_seconds=20.74

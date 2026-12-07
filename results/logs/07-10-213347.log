@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/file_storage01/home/weiyu/lanyi/projects/waimai_sentiment/src/build_report.py", line 192, in <module>
+    main()
+  File "/file_storage01/home/weiyu/lanyi/projects/waimai_sentiment/src/build_report.py", line 75, in main
+    f"完全重复 {int(quality.loc['exact_duplicate','groups'])} 组、多出 {int(quality.loc['exact_duplicate','extra_rows'])} 行。规范化后重复 {int(quality.loc['normalized_duplicate','groups'])} 组、多出 {int(quality.loc['normalized_duplicate','extra_rows'])} 行。标签冲突 {int(quality.loc['label_conflict','groups'])} 组、涉及 {int(quality.loc['label_conflict','rows'])} 行。无意义 {int(quality.loc['junk','rows'])} 条，超短 {int(quality.loc['short','rows'])} 条。{link('02_quality_summary')}、{link('02_conflicts')}、{link('02_junk')}、{link('02_short')}。",
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '7.0'

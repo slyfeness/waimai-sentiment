@@ -1,0 +1,38 @@
+{
+  "python": "3.11.16",
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "cuda_available": true,
+  "cards": [
+    {
+      "index": 0,
+      "name": "NVIDIA A800-SXM4-80GB",
+      "total_bytes": 85094825984,
+      "free_bytes": 84649377792,
+      "available": true
+    },
+    {
+      "index": 1,
+      "name": "NVIDIA A800-SXM4-80GB",
+      "total_bytes": 85094825984,
+      "free_bytes": 84649377792,
+      "available": true
+    },
+    {
+      "index": 2,
+      "name": "NVIDIA A800-SXM4-80GB",
+      "total_bytes": 85094825984,
+      "free_bytes": 84649377792,
+      "available": true
+    },
+    {
+      "index": 3,
+      "name": "NVIDIA A800-SXM4-80GB",
+      "total_bytes": 85094825984,
+      "free_bytes": 84649377792,
+      "available": true
+    }
+  ],
+  "cjk_font": "/file_storage01/home/weiyu/lanyi/projects/waimai_sentiment/assets/fonts/NotoSansCJK-Regular.ttc",
+  "passed": true
+}

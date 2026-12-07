@@ -1,0 +1,8 @@
+{
+  "train_v2": 9518,
+  "flagged": 389,
+  "flagged_fraction": 0.0408699306577012,
+  "removed": 389,
+  "train_v3": 9129,
+  "folds": 5
+}

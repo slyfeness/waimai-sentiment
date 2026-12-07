@@ -1,0 +1,2 @@
+comparison,bert_seed42_macro_f1,tfidf_macro_f1,difference,paired_ci_low,paired_ci_high,interpretation,tfidf_train_seconds,bert_train_seconds,tfidf_inference_seconds,bert_inference_seconds
+BERT V3 seed 42 − TF-IDF V3,0.8890981309612567,0.8921360964811846,-0.0030379655199279654,-0.015987102027193018,0.009736323436961939,差异不显著,0.4834224376827478,24.10161066055298,0.0396976973861455,0.4766289386898279

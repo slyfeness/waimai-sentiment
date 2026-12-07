@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "total": 11987,
+  "positive": 4000,
+  "negative": 7987,
+  "positive_fraction": 0.3336948360724118,
+  "positive_to_negative": 0.5008138224615,
+  "missing_text": 0,
+  "missing_label": 0,
+  "empty_string": 0
+}

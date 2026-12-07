@@ -1,0 +1,59 @@
+{
+  "version": "v3",
+  "seed": 43,
+  "device": "NVIDIA A800-SXM4-80GB",
+  "train_rows": 9129,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2565920910525523,
+      "val_macro_f1": 0.9134925676935671
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.10302533130810809,
+      "val_macro_f1": 0.926136945311675
+    }
+  ],
+  "best_epoch": 2,
+  "val_macro_f1": 0.926136945311675,
+  "train_seconds": 20.502315904945135,
+  "metrics": {
+    "accuracy": 0.9109243697478991,
+    "macro_f1": 0.8990586058660281,
+    "classes": {
+      "0": {
+        "precision": 0.927860696517413,
+        "recall": 0.9395465994962217,
+        "f1": 0.9336670838548186,
+        "support": 794
+      },
+      "1": {
+        "precision": 0.8756476683937824,
+        "recall": 0.8535353535353535,
+        "f1": 0.8644501278772379,
+        "support": 396
+      }
+    },
+    "confusion": [
+      [
+        746,
+        48
+      ],
+      [
+        58,
+        338
+      ]
+    ],
+    "prediction_labels": [
+      0,
+      1
+    ]
+  },
+  "macro_f1_ci": [
+    0.8799229124582844,
+    0.9180162582468301
+  ],
+  "inference_seconds": 0.5417393650859594,
+  "test_md5_verified": true
+}

@@ -1,0 +1,311 @@
+{
+  "status": "COMPLETE",
+  "verified_prediction_sets": 18,
+  "predictions": [
+    "tfidf_v0",
+    "tfidf_v1",
+    "tfidf_v2",
+    "tfidf_v3",
+    "tfidf_v2_word",
+    "bert_v0_s42",
+    "bert_v0_s43",
+    "bert_v0_s44",
+    "bert_v1_s42",
+    "bert_v1_s43",
+    "bert_v1_s44",
+    "bert_v2_s42",
+    "bert_v2_s43",
+    "bert_v2_s44",
+    "bert_v3_s42",
+    "bert_v3_s43",
+    "bert_v3_s44",
+    "llm_zeroshot"
+  ],
+  "test_md5": "93499929ad7d5fce1ca359ef739fd1bb",
+  "data": {
+    "passed": true,
+    "total": 11987,
+    "positive": 4000,
+    "negative": 7987,
+    "positive_fraction": 0.3336948360724118,
+    "positive_to_negative": 0.5008138224615,
+    "missing_text": 0,
+    "missing_label": 0,
+    "empty_string": 0
+  },
+  "cleaning": {
+    "raw_rows": 11987,
+    "junk_removed": 0,
+    "conflict_removed_after_junk": 44,
+    "duplicate_removed_after_conflict": 45,
+    "clean_unique_rows": 11898
+  },
+  "label_conflict_groups": 19,
+  "cleanlab": {
+    "train_v2": 9518,
+    "flagged": 389,
+    "flagged_fraction": 0.0408699306577012,
+    "removed": 389,
+    "train_v3": 9129,
+    "folds": 5
+  },
+  "bert_runs": [
+    {
+      "version": "v0",
+      "seed": 42,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 2,
+      "val_macro_f1": 0.926817482978256,
+      "test_macro_f1": 0.8953857858933048,
+      "test_accuracy": 0.907563025210084,
+      "train_seconds": 17.254224287346005,
+      "inference_seconds": 0.546179860830307
+    },
+    {
+      "version": "v0",
+      "seed": 43,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 2,
+      "val_macro_f1": 0.9205949150839112,
+      "test_macro_f1": 0.908870257202716,
+      "test_accuracy": 0.9201680672268908,
+      "train_seconds": 21.668624255806208,
+      "inference_seconds": 0.5571650695055723
+    },
+    {
+      "version": "v0",
+      "seed": 44,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 2,
+      "val_macro_f1": 0.9273401547677198,
+      "test_macro_f1": 0.8990034522309365,
+      "test_accuracy": 0.9117647058823528,
+      "train_seconds": 21.648686537519097,
+      "inference_seconds": 0.5229064077138901
+    },
+    {
+      "version": "v1",
+      "seed": 42,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 2,
+      "val_macro_f1": 0.9313461538461538,
+      "test_macro_f1": 0.8961338672778041,
+      "test_accuracy": 0.9084033613445378,
+      "train_seconds": 21.32342743687332,
+      "inference_seconds": 0.5343270730227232
+    },
+    {
+      "version": "v1",
+      "seed": 43,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 1,
+      "val_macro_f1": 0.9243979200875752,
+      "test_macro_f1": 0.8942761079979623,
+      "test_accuracy": 0.9084033613445378,
+      "train_seconds": 21.308679865673184,
+      "inference_seconds": 0.4990386553108692
+    },
+    {
+      "version": "v1",
+      "seed": 44,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 2,
+      "val_macro_f1": 0.9285324774847276,
+      "test_macro_f1": 0.8972199418981499,
+      "test_accuracy": 0.9100840336134454,
+      "train_seconds": 21.92212932743132,
+      "inference_seconds": 0.5126121900975704
+    },
+    {
+      "version": "v2",
+      "seed": 42,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 1,
+      "val_macro_f1": 0.9218108974358974,
+      "test_macro_f1": 0.8952988193168068,
+      "test_accuracy": 0.9084033613445378,
+      "train_seconds": 20.739217961207032,
+      "inference_seconds": 0.4667583480477333
+    },
+    {
+      "version": "v2",
+      "seed": 43,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 2,
+      "val_macro_f1": 0.9200087065353432,
+      "test_macro_f1": 0.9009631604723296,
+      "test_accuracy": 0.9126050420168068,
+      "train_seconds": 20.948023406788707,
+      "inference_seconds": 0.5104322973638773
+    },
+    {
+      "version": "v2",
+      "seed": 44,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 2,
+      "val_macro_f1": 0.9261983818029158,
+      "test_macro_f1": 0.9009631604723296,
+      "test_accuracy": 0.9126050420168068,
+      "train_seconds": 20.81838770210743,
+      "inference_seconds": 0.5355589520186186
+    },
+    {
+      "version": "v3",
+      "seed": 42,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 1,
+      "val_macro_f1": 0.9251270468661772,
+      "test_macro_f1": 0.8890981309612567,
+      "test_accuracy": 0.9025210084033614,
+      "train_seconds": 24.10161066055298,
+      "inference_seconds": 0.4766289386898279
+    },
+    {
+      "version": "v3",
+      "seed": 43,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 2,
+      "val_macro_f1": 0.926136945311675,
+      "test_macro_f1": 0.8990586058660281,
+      "test_accuracy": 0.9109243697478993,
+      "train_seconds": 20.50231590494513,
+      "inference_seconds": 0.5417393650859594
+    },
+    {
+      "version": "v3",
+      "seed": 44,
+      "device": "NVIDIA A800-SXM4-80GB",
+      "best_epoch": 2,
+      "val_macro_f1": 0.9277210884353742,
+      "test_macro_f1": 0.9007025280096537,
+      "test_accuracy": 0.9126050420168068,
+      "train_seconds": 21.01268381252885,
+      "inference_seconds": 0.5386237762868404
+    }
+  ],
+  "comparisons": [
+    {
+      "version": "v0",
+      "training_rows": 9595,
+      "tfidf_macro_f1": 0.8919990446620492,
+      "bert_mean": 0.9010864984423193,
+      "bert_sd": 0.0069794020347483,
+      "bert_successful_seeds": 3
+    },
+    {
+      "version": "v1",
+      "training_rows": 9556,
+      "tfidf_macro_f1": 0.890243747296644,
+      "bert_mean": 0.8958766390579721,
+      "bert_sd": 0.001488678701326,
+      "bert_successful_seeds": 3
+    },
+    {
+      "version": "v2",
+      "training_rows": 9518,
+      "tfidf_macro_f1": 0.8911209253885952,
+      "bert_mean": 0.899075046753822,
+      "bert_sd": 0.0032703088909229,
+      "bert_successful_seeds": 3
+    },
+    {
+      "version": "v3",
+      "training_rows": 9129,
+      "tfidf_macro_f1": 0.8921360964811846,
+      "bert_mean": 0.8962864216123129,
+      "bert_sd": 0.0062792723994601,
+      "bert_successful_seeds": 3
+    }
+  ],
+  "v3_pair": {
+    "comparison": "BERT V3 seed 42 − TF-IDF V3",
+    "bert_seed42_macro_f1": 0.8890981309612567,
+    "tfidf_macro_f1": 0.8921360964811846,
+    "difference": -0.0030379655199279,
+    "paired_ci_low": -0.015987102027193,
+    "paired_ci_high": 0.0097363234369619,
+    "interpretation": "差异不显著",
+    "tfidf_train_seconds": 0.4834224376827478,
+    "bert_train_seconds": 24.10161066055298,
+    "tfidf_inference_seconds": 0.0396976973861455,
+    "bert_inference_seconds": 0.4766289386898279
+  },
+  "zero_shot": {
+    "model": "Qwen/Qwen3.5-9B",
+    "class": "Qwen3_5ForConditionalGeneration",
+    "model_path": "/file_storage01/home/weiyu/lanyi/models/Qwen3.5-9B",
+    "enable_thinking": false,
+    "decoding": "greedy",
+    "max_new_tokens": 8,
+    "batch_size": 64,
+    "pilot_rows": 50,
+    "pilot_invalid": 0,
+    "metrics": {
+      "accuracy": 0.9084033613445378,
+      "macro_f1": 0.8942761079979623,
+      "classes": {
+        "0": {
+          "precision": 0.9121540312876053,
+          "recall": 0.9546599496221663,
+          "f1": 0.932923076923077,
+          "support": 794
+        },
+        "1": {
+          "precision": 0.8997214484679665,
+          "recall": 0.8156565656565656,
+          "f1": 0.8556291390728477,
+          "support": 396
+        }
+      },
+      "confusion": [
+        [
+          758,
+          36
+        ],
+        [
+          73,
+          323
+        ]
+      ],
+      "prediction_labels": [
+        0,
+        1
+      ]
+    },
+    "invalid": 0,
+    "invalid_fraction": 0.0,
+    "macro_f1_ci": [
+      0.8735368554600268,
+      0.9133053917991705
+    ],
+    "inference_seconds": 36.25644947215915,
+    "test_md5_verified": true
+  },
+  "leakage": [
+    {
+      "set": "泄漏切分全体",
+      "rows": 1199,
+      "seen_fraction": "0.012510425354462052",
+      "macro_f1": 0.8785546073788965
+    },
+    {
+      "set": "见过",
+      "rows": 15,
+      "seen_fraction": "",
+      "macro_f1": 0.7963800904977376
+    },
+    {
+      "set": "没见过",
+      "rows": 1184,
+      "seen_fraction": "",
+      "macro_f1": 0.8793112587101799
+    },
+    {
+      "set": "正规切分 V2 测试集",
+      "rows": 1190,
+      "seen_fraction": "0.0",
+      "macro_f1": 0.8911209253885952
+    }
+  ],
+  "error_reviewed": 116
+}

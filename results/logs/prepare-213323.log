@@ -1,0 +1,87 @@
+Missing dependencies: jieba wordcloud matplotlib cleanlab>=2.6
+DIRECT host=pypi.org addresses=151.101.0.223,151.101.128.223,151.101.192.223,151.101.64.223
+151.101.0.223 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+151.101.128.223 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+151.101.192.223 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+151.101.64.223 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+HTTPS response=200 remote=151.101.64.223
+DIRECT host=files.pythonhosted.org addresses=151.101.0.223,151.101.128.223,151.101.192.223,151.101.64.223
+151.101.0.223 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+151.101.128.223 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+151.101.192.223 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+151.101.64.223 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+HTTPS response=404 remote=151.101.64.223
+Collecting jieba
+  Downloading jieba-0.42.1.tar.gz (19.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 19.2/19.2 MB 3.8 MB/s eta 0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting wordcloud
+  Downloading wordcloud-1.9.6-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (3.4 kB)
+Collecting matplotlib
+  Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.3/80.3 kB 1.7 MB/s eta 0:00:00
+Collecting cleanlab>=2.6
+  Downloading cleanlab-2.9.0-py3-none-any.whl.metadata (30 kB)
+Requirement already satisfied: numpy>=1.19.3 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from wordcloud) (2.2.6)
+Requirement already satisfied: pillow in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from wordcloud) (12.3.0)
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Collecting cycler>=0.10 (from matplotlib)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib)
+  Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 147.7/147.7 kB 2.0 MB/s eta 0:00:00
+Collecting kiwisolver>=1.3.1 (from matplotlib)
+  Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Requirement already satisfied: packaging>=20.0 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from matplotlib) (26.3)
+Collecting pyparsing>=3 (from matplotlib)
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Requirement already satisfied: python-dateutil>=2.7 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from matplotlib) (2.9.0.post0)
+Requirement already satisfied: scikit-learn>=1.1 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from cleanlab>=2.6) (1.9.1)
+Requirement already satisfied: tqdm>=4.53.0 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from cleanlab>=2.6) (4.70.1)
+Requirement already satisfied: pandas>=1.4.0 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from cleanlab>=2.6) (3.0.6)
+Collecting termcolor>=2.4.0 (from cleanlab>=2.6)
+  Downloading termcolor-3.4.0-py3-none-any.whl.metadata (8.1 kB)
+Requirement already satisfied: six>=1.5 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from python-dateutil>=2.7->matplotlib) (1.17.0)
+Requirement already satisfied: scipy>=1.10.0 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from scikit-learn>=1.1->cleanlab>=2.6) (1.17.1)
+Requirement already satisfied: joblib>=1.4.0 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from scikit-learn>=1.1->cleanlab>=2.6) (1.6.0)
+Requirement already satisfied: narwhals>=2.0.1 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from scikit-learn>=1.1->cleanlab>=2.6) (2.26.0)
+Requirement already satisfied: threadpoolctl>=3.5.0 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from scikit-learn>=1.1->cleanlab>=2.6) (3.7.0)
+Requirement already satisfied: cloudpickle>=3.0 in /file_storage01/home/weiyu/lanyi/envs/successful_phase05_20261007/lib/python3.11/site-packages (from joblib>=1.4.0->scikit-learn>=1.1->cleanlab>=2.6) (3.1.2)
+Downloading wordcloud-1.9.6-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (551 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 551.3/551.3 kB 2.4 MB/s eta 0:00:00
+Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 3.6 MB/s eta 0:00:00
+Downloading cleanlab-2.9.0-py3-none-any.whl (306 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 306.1/306.1 kB 1.7 MB/s eta 0:00:00
+Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 355.2/355.2 kB 2.1 MB/s eta 0:00:00
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 3.5 MB/s eta 0:00:00
+Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 2.9 MB/s eta 0:00:00
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.4/126.4 kB 2.2 MB/s eta 0:00:00
+Downloading termcolor-3.4.0-py3-none-any.whl (11 kB)
+Building wheels for collected packages: jieba
+  Building wheel for jieba (pyproject.toml): started
+  Building wheel for jieba (pyproject.toml): finished with status 'done'
+  Created wheel for jieba: filename=jieba-0.42.1-py3-none-any.whl size=19314509 sha256=1481be20b5d64b2d3baa2c128a716700dc97764576017fc37a78416f0c8ab1de
+  Stored in directory: /file_storage01/home/weiyu/lanyi/projects/waimai_sentiment/cache/pip/wheels/ac/60/cf/538a1f183409caf1fc136b5d2c2dee329001ef6da2c5084bef
+Successfully built jieba
+Installing collected packages: jieba, termcolor, pyparsing, kiwisolver, fonttools, cycler, contourpy, matplotlib, wordcloud, cleanlab
+Successfully installed cleanlab-2.9.0 contourpy-1.3.3 cycler-0.12.1 fonttools-4.69.1 jieba-0.42.1 kiwisolver-1.5.1 matplotlib-3.11.2 pyparsing-3.3.3 termcolor-3.4.0 wordcloud-1.9.6
+All requested packages imported; torch 2.10.0+cu128 CUDA build 12.8
+DIRECT host=raw.githubusercontent.com addresses=185.199.108.133,185.199.109.133,185.199.110.133,185.199.111.133
+185.199.108.133 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+185.199.109.133 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+185.199.110.133 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+185.199.111.133 via 172.29.15.254 dev bond0 src 172.29.15.28 uid 1037 
+curl: (35) OpenSSL SSL_connect: Connection reset by peer in connection to raw.githubusercontent.com:443 
+HTTPS response=000 remote=185.199.109.133
